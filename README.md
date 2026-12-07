@@ -13,7 +13,7 @@
 - 🚀 **Core Engineer & Web3 Developer** @
   - **[SolHedge](https://github.com/solhedge-team)**
   - **[Hedgin](https://github.com/HedginVault)**
-  - **XFlare**
+  - **[XFlare](https://github.com/XFlareApp)**
 
 ---
 
